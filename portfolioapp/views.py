@@ -27,6 +27,13 @@ def project(request):
 
         },
         {
+
+            'title':'My Course Tracker',
+            'description':'A React-based To-Do-Application designed to plan,track and manage course-related tasks efficiently.Users can add,update,delete and mark course tasks as completed.',
+            'used_techs':'React.js,JavaScript(ES6),JSX,HTML',
+            'gitpath':'https://github.com/sushmithadinakaran/projectreactcourse'
+        },
+        {
          'title':"Patient Appointment Schedular",
          'description':'This project helps hospital staff handle patient apponitments with features like adding new apponitments and removing them instantly using JavaScript DOM.',        
          'used_techs':'Html,Css,js DOM',
